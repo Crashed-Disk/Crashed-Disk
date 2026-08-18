@@ -1,16 +1,20 @@
-## Hi there 👋
+# Leigh Tucker
 
-<!--
-**Crashed-Disk/Crashed-Disk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT-focused professional with an interest in infrastructure, networking, practical troubleshooting, WordPress, and photography.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and maintaining practical IT documentation and safe admin-script templates
+- Studying Computing and IT with the Open University
+- Developing skills in IT service management, infrastructure, networking, and web optimisation
+- Maintaining a photography website and improving its performance and design
+
+## What I use
+
+Windows and macOS · Microsoft 365 · WordPress · PowerShell · GitHub · Notion · Networking and backup tools
+
+## Featured work
+
+- Private IT scripts, runbooks, and study notes
+- Website documentation and change records
+- Practical infrastructure and troubleshooting resources
